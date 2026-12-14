@@ -1,16 +1,43 @@
 .summary-card {
+  --summary-card-accent: var(--color-primary);
+
   padding: var(--space-5);
   border: 1px solid var(--color-border);
+  border-top: 3px solid var(--summary-card-accent);
   border-radius: var(--radius-lg);
   background-color: var(--color-surface);
   box-shadow: var(--shadow-sm);
 }
 
+.summary-card--success {
+  --summary-card-accent: var(--color-success);
+}
+
+.summary-card--danger {
+  --summary-card-accent: var(--color-danger);
+}
+
+.summary-card--warning {
+  --summary-card-accent: var(--color-warning);
+}
+
 .summary-card__title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
   margin: 0;
   font-size: 0.875rem;
   font-weight: 500;
   color: var(--color-text-muted);
+}
+
+.summary-card__title::before {
+  content: '';
+  flex-shrink: 0;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: var(--summary-card-accent);
 }
 
 .summary-card__value {

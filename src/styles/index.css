@@ -12,6 +12,9 @@
   --color-border: #e2e8f0;
   --color-text: #0f172a;
   --color-text-muted: #64748b;
+  --color-success: #15803d;
+  --color-danger: #b91c1c;
+  --color-warning: #b45309;
 
   --space-1: 0.25rem;
   --space-2: 0.5rem;

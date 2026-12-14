@@ -1,23 +1,28 @@
 import BalanceCard from '../components/dashboard/BalanceCard'
 import RecentTransactions from '../components/dashboard/RecentTransactions'
-import SummaryCard from '../components/dashboard/SummaryCard'
+import SummaryCard, {
+  type SummaryCardProps,
+} from '../components/dashboard/SummaryCard'
 import './Page.css'
 
-const SUMMARY_CARDS = [
+const SUMMARY_CARDS: SummaryCardProps[] = [
   {
     title: 'Monthly Income',
     value: 'PKR --',
     description: 'Total credits this month',
+    tone: 'success',
   },
   {
     title: 'Monthly Spending',
     value: 'PKR --',
     description: 'Total debits this month',
+    tone: 'danger',
   },
   {
     title: 'Pending Payments',
     value: '--',
     description: 'Awaiting processing',
+    tone: 'warning',
   },
 ]
 
